@@ -8,7 +8,7 @@
   --track: #dfe6ea;
   --edge: #5b7482;
   --link: #135e80;
-  --symbol: min(2.5rem, 52px);
+  --symbol: min(4.25rem, 80px);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -79,6 +79,8 @@ a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
   -webkit-mask: var(--art) center / contain no-repeat;
   mask: var(--art) center / contain no-repeat;
 }
+.row .symbol { height: 3.25rem; }
+.thumb { display: block; width: 100%; height: auto; border-radius: 0.5rem; }
 .symbol.large { width: 8rem; height: 8rem; margin: 2rem auto; }
 
 .bar { position: relative; height: 0.85rem; border-radius: 0.45rem; background: var(--track); margin: 0.5rem 0 0.3rem; }

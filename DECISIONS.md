@@ -66,3 +66,12 @@ Revisit if widgets, or photo and bloom logging on the phone, become important.
 - **Rationale:** No version number to forget when `plants.json` is edited.
 - **Trade-offs:** Opening can take up to 3 seconds on a poor connection. Redrawn artwork appears the second time it is viewed.
 - **Status:** Accepted
+
+## D008: Miniature illustrations in the lists
+- **Date:** 2026-12-25
+- **Context:** The line-drawn symbols were a single colour, and many bars are grey because the flower colour is unknown. The owner asked for more colour.
+- **Options:** (1) Keep the symbols. (2) Colour the symbols. (3) Show small versions of the illustrations.
+- **Decision:** Option 3. This supersedes the symbol part of D003; the season timeline stays. A plant without an illustration still shows its symbol.
+- **Rationale:** The owner's choice. Uses artwork that is already saved for offline use.
+- **Trade-offs:** Bars are slightly shorter. Where the flower colour is unknown, the picture's colour is an example; only the plant screen says so.
+- **Status:** Accepted

@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 2026-12-25: Published, and miniature art in the lists
+- **Change:** The owner published the app at https://gbont.github.io/garden-app/ and tested it. The lists now show small versions of the illustrations instead of the symbols (D008).
+- **Reason:** The owner asked for more colour in the lists.
+- **Impact:** Both list screens are more colourful. Checked at 375 and 430 px, in light and dark, and with double-size text.
+
 ## 2026-12-25: Dutch app, all illustrations, install and offline use
 - **Change:** Put the app and plant data in Dutch (D006). Added klimjasmijn and echinacea, changed distel to kogeldistel and leverkruid to longkruid, and recorded the owner's answers on verbena, hortensia and rozen. Drew the other 64 illustrations and four symbols. Added the web app manifest, icons and `sw.js` (D007).
 - **Reason:** The owner approved the illustration style, answered the open questions and asked to continue with the plan.

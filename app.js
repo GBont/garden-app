@@ -44,6 +44,12 @@ function symbol(plant, large = false) {
   return node;
 }
 
+// Small picture for the lists. A plant without an illustration shows its symbol.
+function thumbnail(plant) {
+  if (!plant.art.illustration) return symbol(plant);
+  return el('img', { class: 'thumb', src: plant.art.illustration, width: '320', height: '260', alt: '', loading: 'lazy' });
+}
+
 function barFill(colors) {
   const [first, second] = (colors || []).map((name) => COLORS[name.toLowerCase()] || NO_COLOR);
   if (!first) return NO_COLOR;
@@ -87,7 +93,7 @@ function plantRow(plant, date) {
   return el('li', {}, el('a', {
     class: 'row', href: `#/plant/${plant.id}`, 'aria-label': rowLabel(plant, state),
   },
-  symbol(plant),
+  thumbnail(plant),
   el('div', {},
     el('div', { class: 'name' }, plant.commonName),
     plant.bloom.value?.length ? bar(plant, date) : null,
