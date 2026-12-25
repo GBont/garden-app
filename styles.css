@@ -1,0 +1,111 @@
+:root {
+  color-scheme: light dark;
+  --page: #eef3f5;
+  --card: #ffffff;
+  --ink: #17303d;
+  --ink-soft: #456070;
+  --line: #c9d6dc;
+  --track: #dfe6ea;
+  --edge: #5b7482;
+  --link: #135e80;
+  --symbol: min(2.5rem, 52px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #101b21;
+    --card: #19272f;
+    --ink: #e8f0f3;
+    --ink-soft: #a9bdc7;
+    --line: #30444f;
+    --track: #2a3b45;
+    --edge: #8ba2ae;
+    --link: #8fd0ee;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-family: -apple-system, system-ui, sans-serif; font-size: 17px; -webkit-text-size-adjust: 100%; }
+
+/* On iPhone, follow the text size chosen in Settings. */
+@supports (-webkit-touch-callout: none) {
+  html { font: -apple-system-body; }
+}
+
+body { margin: 0; background: var(--page); color: var(--ink); line-height: 1.4; }
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: calc(1rem + env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right))
+    calc(6rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+}
+
+h1, h2, p, ul, dl, dd { margin: 0; padding: 0; }
+h1 { font-size: 1.65rem; line-height: 1.2; overflow-wrap: anywhere; }
+h1:focus { outline: none; }
+h2 { font-size: 1.1rem; margin: 1.75rem 0 0.5rem; }
+ul { list-style: none; }
+a { color: var(--link); }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+
+.soft { color: var(--ink-soft); }
+.banner { background: var(--ink); color: var(--page); padding: calc(0.5rem + env(safe-area-inset-top)) 1rem 0.5rem; text-align: center; font-size: 0.85rem; }
+.banner:not([hidden]) + main { padding-top: 1rem; }
+.message { background: var(--card); border-radius: 0.75rem; padding: 1rem; margin-top: 1rem; }
+
+.rows { background: var(--card); border-radius: 0.75rem; overflow: hidden; }
+.rows li + li { border-top: 1px solid var(--line); }
+.row {
+  display: grid;
+  grid-template-columns: var(--symbol) minmax(0, 1fr);
+  gap: 0.15rem 12px;
+  align-items: center;
+  min-height: 4.5rem;
+  padding: 0.75rem 12px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.row:active { background: var(--track); }
+.row:focus-visible { outline-offset: -3px; }
+.name { font-weight: 600; overflow-wrap: anywhere; }
+.when { font-size: 0.85rem; color: var(--ink-soft); }
+
+.symbol {
+  width: var(--symbol);
+  height: var(--symbol);
+  background: var(--ink);
+  -webkit-mask: var(--art) center / contain no-repeat;
+  mask: var(--art) center / contain no-repeat;
+}
+.symbol.large { width: 8rem; height: 8rem; margin: 2rem auto; }
+
+.bar { position: relative; height: 0.85rem; border-radius: 0.45rem; background: var(--track); margin: 0.5rem 0 0.3rem; }
+.bar span { position: absolute; top: 0; height: 100%; min-width: 4px; border: 1px solid var(--edge); border-radius: 0.45rem; }
+.bar .today { top: -0.25rem; height: 1.35rem; width: 3px; min-width: 0; margin-left: -1.5px; border: 0; border-radius: 0; background: var(--ink); box-shadow: 0 0 0 1px var(--card); }
+.months { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); font-size: min(0.7rem, 14px); color: var(--ink-soft); }
+.year-head { padding: 0 12px 0.35rem calc(var(--symbol) + 24px); margin-top: 1rem; }
+
+.back { display: inline-flex; align-items: center; min-height: 44px; padding-right: 1rem; font-weight: 600; text-decoration: none; }
+.art { display: block; width: 100%; height: auto; border-radius: 0.75rem; margin: 0.25rem 0 1rem; }
+.caption { font-size: 0.85rem; color: var(--ink-soft); margin: -0.5rem 0 1rem; }
+.facts { background: var(--card); border-radius: 0.75rem; padding: 0 1rem; margin-top: 1rem; }
+.facts > div { padding: 0.75rem 0; }
+.facts > div + div { border-top: 1px solid var(--line); }
+.facts dt { font-size: 0.85rem; color: var(--ink-soft); }
+.source { font-size: 0.85rem; color: var(--ink-soft); }
+.source a { display: inline-flex; align-items: center; min-height: 44px; }
+
+.tabs {
+  position: fixed;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  background: var(--card);
+  border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.tabs a { flex: 1; max-width: 12rem; min-height: 3.25rem; display: flex; align-items: center; justify-content: center; color: var(--ink-soft); font-weight: 600; text-decoration: none; border-top: 3px solid transparent; }
+.tabs a:focus-visible { outline-offset: -3px; }
+.tabs a[aria-current] { color: var(--ink); border-top-color: var(--ink); }

@@ -1,0 +1,4033 @@
+{
+  "schemaVersion": 1,
+  "region": "Noordwest-Europa",
+  "sources": {
+    "br-varens": {
+      "title": "Varens (Farn)",
+      "publisher": "Bresser Benelux",
+      "url": "https://www.bresserbenelux.nl/guidebook/microscopie/smart-slides/farn/",
+      "accessed": "2026-12-25"
+    },
+    "wp-perzikkruid": {
+      "title": "Perzikkruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/perzikkruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-adderwortel": {
+      "title": "Adderwortel",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/adderwortel.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-aster": {
+      "title": "Aster",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/aster/",
+      "accessed": "2026-12-25"
+    },
+    "rhs-aster": {
+      "title": "Asters kweken (Engels)",
+      "publisher": "RHS",
+      "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
+      "accessed": "2026-12-25"
+    },
+    "gw-geranium": {
+      "title": "Geranium of ooievaarsbek",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/geranium/",
+      "accessed": "2026-12-25"
+    },
+    "wp-beemdooievaarsbek": {
+      "title": "Beemdooievaarsbek",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/beemdooievaarsbek.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-vlinderstruik": {
+      "title": "Vlinderstruik",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/vlinderstruik/",
+      "accessed": "2026-12-25"
+    },
+    "wp-vlinderstruik": {
+      "title": "Vlinderstruik",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/vlinderstruik.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-vrouwenmantel": {
+      "title": "Fraaie vrouwenmantel",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/vrouwenmantel/",
+      "accessed": "2026-12-25"
+    },
+    "wp-fraaievrouwenmantel": {
+      "title": "Fraaie vrouwenmantel",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/fraaievrouwenmantel.htm",
+      "accessed": "2026-12-25"
+    },
+    "pl-hydrangea-macrophylla": {
+      "title": "Hydrangea macrophylla",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/H/1/hydrangea-macrophylla/11979.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-boerenhortensia": {
+      "title": "Boerenhortensia",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/boerenhortensia/",
+      "accessed": "2026-12-25"
+    },
+    "gw-gaura-lindheimeri": {
+      "title": "Lindheimers prachtkaars",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/gaura-lindheimeri/",
+      "accessed": "2026-12-25"
+    },
+    "pl-gaura-lindheimeri": {
+      "title": "Gaura lindheimeri",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/G/1/gaura-lindheimeri/3197.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-gaura-oenothera": {
+      "title": "Gaura (prachtkaars)",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/gaura-oenothera/",
+      "accessed": "2026-12-25"
+    },
+    "gw-verbena-bonariensis-ijzerhard": {
+      "title": "IJzerhard",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/verbena-bonariensis-ijzerhard/",
+      "accessed": "2026-12-25"
+    },
+    "pl-verbena-bonariensis": {
+      "title": "Verbena bonariensis",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/V/1/verbena-bonariensis/8479.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-krentenboompje": {
+      "title": "Krentenboompje",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/krentenboompje/",
+      "accessed": "2026-12-25"
+    },
+    "wp-amerikaanskrentenboompje": {
+      "title": "Amerikaans krentenboompje",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/amerikaanskrentenboompje.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-tulpen": {
+      "title": "Tulp",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/tulpen/",
+      "accessed": "2026-12-25"
+    },
+    "rhs-tulip": {
+      "title": "Tulpen kweken (Engels)",
+      "publisher": "RHS",
+      "url": "https://www.rhs.org.uk/plants/tulip/growing-guide",
+      "accessed": "2026-12-25"
+    },
+    "gw-magnolia": {
+      "title": "Beverboom",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/magnolia/",
+      "accessed": "2026-12-25"
+    },
+    "wp-sering": {
+      "title": "Sering",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/sering.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-vingerhoedskruid": {
+      "title": "Vingerhoedskruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/vingerhoedskruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-blauwedruifjes": {
+      "title": "Blauwe druifjes",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/blauwedruifjes.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-zoetekers": {
+      "title": "Zoete kers",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/zoetekers.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-kersenboom": {
+      "title": "Kersenboom",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/kersenboom/",
+      "accessed": "2026-12-25"
+    },
+    "gw-clematis": {
+      "title": "Bosrank",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/clematis/",
+      "accessed": "2026-12-25"
+    },
+    "gw-rozen": {
+      "title": "Roos",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/rozen/",
+      "accessed": "2026-12-25"
+    },
+    "wk-rose": {
+      "title": "Rose (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rose",
+      "accessed": "2026-12-25"
+    },
+    "gw-blauweregen-wisteria": {
+      "title": "Blauweregen",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/blauweregen-wisteria/",
+      "accessed": "2026-12-25"
+    },
+    "wk-wisteria": {
+      "title": "Wisteria (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wisteria",
+      "accessed": "2026-12-25"
+    },
+    "gw-passiebloem-passiflora": {
+      "title": "Passiebloem",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/passiebloem-passiflora/",
+      "accessed": "2026-12-25"
+    },
+    "wk-passiflora_caerulea": {
+      "title": "Passiflora caerulea (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Passiflora_caerulea",
+      "accessed": "2026-12-25"
+    },
+    "gw-salvia": {
+      "title": "Salie",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/salvia/",
+      "accessed": "2026-12-25"
+    },
+    "wp-wildemarjolein": {
+      "title": "Wilde marjolein",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/wildemarjolein.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-phlox": {
+      "title": "Vlambloem",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/phlox/",
+      "accessed": "2026-12-25"
+    },
+    "pl-phlox-paniculata": {
+      "title": "Phlox paniculata",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/P/1/phlox-paniculata/6305.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-camelia": {
+      "title": "Camelia",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/camelia/",
+      "accessed": "2026-12-25"
+    },
+    "wk-camellia": {
+      "title": "Camellia (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Camellia",
+      "accessed": "2026-12-25"
+    },
+    "gw-kamperfoelie": {
+      "title": "Kamperfoelie",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/kamperfoelie/",
+      "accessed": "2026-12-25"
+    },
+    "wp-klimop": {
+      "title": "Klimop",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/klimop.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-hedera": {
+      "title": "Klimop",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/hedera/",
+      "accessed": "2026-12-25"
+    },
+    "pl-hydrangea-petiolaris": {
+      "title": "Hydrangea petiolaris",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/H/1/hydrangea-petiolaris/12075.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-klimhortensia": {
+      "title": "Klimhortensia",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/klimhortensia/",
+      "accessed": "2026-12-25"
+    },
+    "wp-appel": {
+      "title": "Appel",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/appel.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-peer": {
+      "title": "Peer",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/peer.htm",
+      "accessed": "2026-12-25"
+    },
+    "pl-hydrangea-paniculata": {
+      "title": "Hydrangea paniculata",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/H/1/hydrangea-paniculata/12065.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-pluimhortensia": {
+      "title": "Pluimhortensia",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/pluimhortensia/",
+      "accessed": "2026-12-25"
+    },
+    "gw-crocosmia": {
+      "title": "Crocosmia (montbretia)",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/crocosmia/",
+      "accessed": "2026-12-25"
+    },
+    "wp-koninginnekruid": {
+      "title": "Koninginnekruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/koninginnekruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-herfstanemoon": {
+      "title": "Herfstanemoon",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/herfstanemoon/",
+      "accessed": "2026-12-25"
+    },
+    "wk-eriocapitella_hupehensis": {
+      "title": "Eriocapitella hupehensis (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eriocapitella_hupehensis",
+      "accessed": "2026-12-25"
+    },
+    "gw-geum": {
+      "title": "Nagelkruid",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/geum/",
+      "accessed": "2026-12-25"
+    },
+    "wp-geelnagelkruid": {
+      "title": "Geel nagelkruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/geelnagelkruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-skimmia": {
+      "title": "Skimmia",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/skimmia/",
+      "accessed": "2026-12-25"
+    },
+    "pl-skimmia-japonica": {
+      "title": "Skimmia japonica",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/S/1/skimmia-japonica/16037.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-hosta": {
+      "title": "Hosta",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/hosta/",
+      "accessed": "2026-12-25"
+    },
+    "wk-hosta": {
+      "title": "Hosta (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hosta",
+      "accessed": "2026-12-25"
+    },
+    "gw-kogeldistel": {
+      "title": "Kogeldistel",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/kogeldistel/",
+      "accessed": "2026-12-25"
+    },
+    "gw-lavendel": {
+      "title": "Lavendel",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/lavendel/",
+      "accessed": "2026-12-25"
+    },
+    "wp-echtelavendel": {
+      "title": "Echte lavendel",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/echtelavendel.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-rozemarijn": {
+      "title": "Rozemarijn",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/rozemarijn.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-vijgenboom": {
+      "title": "Vijgenboom",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/vijgenboom/",
+      "accessed": "2026-12-25"
+    },
+    "pl-ficus-carica": {
+      "title": "Ficus carica",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/F/1/ficus-carica/11564.html",
+      "accessed": "2026-12-25"
+    },
+    "wp-aalbes": {
+      "title": "Aalbes",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/aalbes.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-narcis-narcissus": {
+      "title": "Narcis",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/narcis-narcissus/",
+      "accessed": "2026-12-25"
+    },
+    "gw-vergeet-me-nietjes": {
+      "title": "Vergeet-me-nietjes",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/vergeet-me-nietjes/",
+      "accessed": "2026-12-25"
+    },
+    "wp-bosvergeet-mij-nietje": {
+      "title": "Bosvergeet-mij-nietje",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/bosvergeet-mij-nietje.htm",
+      "accessed": "2026-12-25"
+    },
+    "pl-erysimum-linifolium": {
+      "title": "Erysimum linifolium",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/E/1/erysimum-linifolium/3010.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-muurbloem": {
+      "title": "Muurbloem, steenraket",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/muurbloem/",
+      "accessed": "2026-12-25"
+    },
+    "nc-erysimum": {
+      "title": "Erysimum linifolium (Engels)",
+      "publisher": "NC State Extension",
+      "url": "https://plants.ces.ncsu.edu/plants/erysimum-linifolium/",
+      "accessed": "2026-12-25"
+    },
+    "gw-agapanthus": {
+      "title": "Agapanthus",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/agapanthus/",
+      "accessed": "2026-12-25"
+    },
+    "wp-grootkaasjeskruid": {
+      "title": "Groot kaasjeskruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/grootkaasjeskruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-muskuskaasjeskruid": {
+      "title": "Muskuskaasjeskruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/muskuskaasjeskruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-poelruit": {
+      "title": "Poelruit",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/poelruit.htm",
+      "accessed": "2026-12-25"
+    },
+    "pl-clerodendrum-trichotomum": {
+      "title": "Clerodendrum trichotomum",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/C/1/clerodendrum-trichotomum/10473.html",
+      "accessed": "2026-12-25"
+    },
+    "wk-clerodendrum_trichotomum": {
+      "title": "Clerodendrum trichotomum (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Clerodendrum_trichotomum",
+      "accessed": "2026-12-25"
+    },
+    "gw-longkruid": {
+      "title": "Longkruid",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/longkruid/",
+      "accessed": "2026-12-25"
+    },
+    "wp-gevlektlongkruid": {
+      "title": "Gevlekt longkruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/gevlektlongkruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-korenbloem": {
+      "title": "Korenbloem",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/korenbloem.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-amerikaanse-sering": {
+      "title": "Amerikaanse sering",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/amerikaanse-sering/",
+      "accessed": "2026-12-25"
+    },
+    "gw-sedum": {
+      "title": "Vetkruid",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/sedum/",
+      "accessed": "2026-12-25"
+    },
+    "wp-hemelsleutel": {
+      "title": "Hemelsleutel",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/hemelsleutel.htm",
+      "accessed": "2026-12-25"
+    },
+    "pl-actaea-simplex": {
+      "title": "Actaea simplex",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/A/1/actaea-simplex/2030.html",
+      "accessed": "2026-12-25"
+    },
+    "gw-gebroken-hartje": {
+      "title": "Gebroken hartje",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/gebroken-hartje/",
+      "accessed": "2026-12-25"
+    },
+    "pl-dicentra-spectabilis": {
+      "title": "Dicentra spectabilis",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/D/1/dicentra-spectabilis/2600.html",
+      "accessed": "2026-12-25"
+    },
+    "wp-zwarteappelbes": {
+      "title": "Zwarte appelbes",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/zwarteappelbes.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-allium-sierui": {
+      "title": "Sierui",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/allium-sierui/",
+      "accessed": "2026-12-25"
+    },
+    "rhs-allium": {
+      "title": "Sieruien kweken (Engels)",
+      "publisher": "RHS",
+      "url": "https://www.rhs.org.uk/plants/allium/growing-guide",
+      "accessed": "2026-12-25"
+    },
+    "gw-krokus": {
+      "title": "Krokus",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/krokus/",
+      "accessed": "2026-12-25"
+    },
+    "wk-crocus": {
+      "title": "Crocus (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Crocus",
+      "accessed": "2026-12-25"
+    },
+    "wp-echtevaleriaan": {
+      "title": "Echte valeriaan",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/echtevaleriaan.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-stokroos": {
+      "title": "Stokroos",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/stokroos.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-pioenroos": {
+      "title": "Pioenroos",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/pioenroos/",
+      "accessed": "2026-12-25"
+    },
+    "wk-peony": {
+      "title": "Peony (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Peony",
+      "accessed": "2026-12-25"
+    },
+    "wp-knopighelmkruid": {
+      "title": "Knopig helmkruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/knopighelmkruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-geoordhelmkruid": {
+      "title": "Geoord helmkruid",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/geoordhelmkruid.htm",
+      "accessed": "2026-12-25"
+    },
+    "wp-venkel": {
+      "title": "Venkel",
+      "publisher": "wilde-planten.nl",
+      "url": "https://wilde-planten.nl/venkel.htm",
+      "accessed": "2026-12-25"
+    },
+    "gw-cosmea": {
+      "title": "Cosmea",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/cosmea/",
+      "accessed": "2026-12-25"
+    },
+    "pl-cosmos-bipinnatus": {
+      "title": "Cosmos bipinnatus",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/C/1/cosmos-bipinnatus/22377.html",
+      "accessed": "2026-12-25"
+    },
+    "wk-cosmos_bipinnatus": {
+      "title": "Cosmos bipinnatus (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cosmos_bipinnatus",
+      "accessed": "2026-12-25"
+    },
+    "hj-physostegia": {
+      "title": "Physostegia",
+      "publisher": "Heijnen Planten",
+      "url": "https://www.heijnen-planten.nl/physostegia",
+      "accessed": "2026-12-25"
+    },
+    "pl-physostegia-virginiana": {
+      "title": "Physostegia virginiana",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/P/1/physostegia-virginiana/6526.html",
+      "accessed": "2026-12-25"
+    },
+    "pl-aruncus-dioicus": {
+      "title": "Aruncus dioicus",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/A/1/aruncus-dioicus/830.html",
+      "accessed": "2026-12-25"
+    },
+    "wk-aruncus_dioicus": {
+      "title": "Aruncus dioicus (Engels)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aruncus_dioicus",
+      "accessed": "2026-12-25"
+    },
+    "gw-toscaanse-jasmijn": {
+      "title": "Toscaanse jasmijn of sterjasmijn",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/toscaanse-jasmijn/",
+      "accessed": "2026-12-25"
+    },
+    "gw-jasmijn": {
+      "title": "Gewone jasmijn",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/jasmijn/",
+      "accessed": "2026-12-25"
+    },
+    "gw-echinacea-purpurea": {
+      "title": "Rode zonnehoed",
+      "publisher": "Gardeners' World Nederland",
+      "url": "https://www.gardenersworldmagazine.nl/planten/echinacea-purpurea/",
+      "accessed": "2026-12-25"
+    },
+    "pl-echinacea-purpurea": {
+      "title": "Echinacea purpurea",
+      "publisher": "Plantago",
+      "url": "https://www.plantago.nl/plantindex/plant/BO/E/1/echinacea-purpurea/2772.html",
+      "accessed": "2026-12-25"
+    }
+  },
+  "plants": [
+    {
+      "id": "varens",
+      "commonName": "Varens",
+      "location": "",
+      "notes": "Varens planten zich voort met sporen en hebben geen bloemen. De soort is niet bekend.",
+      "art": {
+        "symbol": "art/symbols/fern.svg",
+        "illustration": "art/plants/varens.svg"
+      },
+      "botanicalName": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "bloom": {
+        "value": [],
+        "status": "sourced",
+        "sourceIds": [
+          "br-varens"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "persicaria",
+      "commonName": "Persicaria",
+      "location": "",
+      "notes": "De bloeitijd hangt af van de soort, en die is niet bekend. De tekening toont een algemene persicaria.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/persicaria.svg"
+      },
+      "botanicalName": {
+        "value": "Persicaria",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-perzikkruid",
+          "wp-adderwortel"
+        ]
+      },
+      "bloom": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "aar",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-perzikkruid",
+          "wp-adderwortel"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "aster",
+      "commonName": "Aster",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd.",
+      "art": {
+        "symbol": "art/symbols/daisy.svg",
+        "illustration": "art/plants/aster.svg"
+      },
+      "botanicalName": {
+        "value": "Symphyotrichum (vroeger Aster)",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-aster"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-aster"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "madeliefvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-aster"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 20,
+          "max": 200
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "rhs-aster"
+        ]
+      }
+    },
+    {
+      "id": "geranium",
+      "commonName": "Geranium",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. Dit is de winterharde geranium (ooievaarsbek), niet de potplant pelargonium.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/geranium.svg"
+      },
+      "botanicalName": {
+        "value": "Geranium",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-geranium"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-geranium"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "schotelvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-beemdooievaarsbek"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "vlinderstruik",
+      "commonName": "Vlinderstruik",
+      "location": "",
+      "notes": "De bloemen kunnen paars, roze of wit zijn. Wilde-planten.nl noemt een langere bloeitijd: juni tot en met oktober.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/vlinderstruik.svg"
+      },
+      "botanicalName": {
+        "value": "Buddleja davidii",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vlinderstruik"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vlinderstruik"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "pluim",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vlinderstruik"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 100,
+          "max": 250
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vlinderstruik"
+        ]
+      }
+    },
+    {
+      "id": "vrouwenmantel",
+      "commonName": "Vrouwenmantel",
+      "location": "",
+      "notes": "Wilde-planten.nl noemt een vroegere bloeitijd: april tot en met juli.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/vrouwenmantel.svg"
+      },
+      "botanicalName": {
+        "value": "Alchemilla mollis",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vrouwenmantel",
+          "wp-fraaievrouwenmantel"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vrouwenmantel"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "geelgroen"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vrouwenmantel",
+          "wp-fraaievrouwenmantel"
+        ]
+      },
+      "flowerForm": {
+        "value": "losse tuil",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-fraaievrouwenmantel"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 10,
+          "max": 90
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-fraaievrouwenmantel"
+        ]
+      }
+    },
+    {
+      "id": "hortensia",
+      "commonName": "Hortensia",
+      "location": "",
+      "notes": "Meerdere planten in verschillende kleuren. Roze en blauw hangen ook af van de zuurgraad van de grond.",
+      "art": {
+        "symbol": "art/symbols/globe.svg",
+        "illustration": "art/plants/hortensia.svg"
+      },
+      "botanicalName": {
+        "value": "Hydrangea macrophylla",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-macrophylla"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-macrophylla",
+          "gw-boerenhortensia"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "verschillende kleuren"
+        ],
+        "status": "owner",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "bolvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-macrophylla"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 40,
+          "max": 100
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-macrophylla"
+        ]
+      }
+    },
+    {
+      "id": "gaura",
+      "commonName": "Gaura",
+      "location": "",
+      "notes": "De bloemen kunnen wit of roze zijn. Plantago noemt een kortere bloeitijd: juli tot en met september.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/gaura.svg"
+      },
+      "botanicalName": {
+        "value": "Gaura lindheimeri (Oenothera lindheimeri)",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-gaura-lindheimeri"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-gaura-lindheimeri"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "stervormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-gaura-oenothera"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 75,
+          "max": 100
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-gaura-lindheimeri"
+        ]
+      }
+    },
+    {
+      "id": "verbena",
+      "commonName": "Verbena",
+      "location": "",
+      "notes": "Volgens de tuineigenaar de hoge paarse verbena.",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/verbena.svg"
+      },
+      "botanicalName": {
+        "value": "Verbena bonariensis",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-verbena-bonariensis-ijzerhard",
+          "pl-verbena-bonariensis"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-verbena-bonariensis-ijzerhard"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "paars"
+        ],
+        "status": "owner",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "plat scherm",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-verbena-bonariensis-ijzerhard"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 50,
+          "max": 150
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-verbena-bonariensis"
+        ]
+      }
+    },
+    {
+      "id": "krentenboompje",
+      "commonName": "Krentenboompje",
+      "location": "",
+      "notes": "Hoogte en bloeitijd gelden voor Amelanchier lamarckii. Gardeners' World noemt maart tot en met mei.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/krentenboompje.svg"
+      },
+      "botanicalName": {
+        "value": "Amelanchier",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-krentenboompje"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-amerikaanskrentenboompje"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-krentenboompje",
+          "wp-amerikaanskrentenboompje"
+        ]
+      },
+      "flowerForm": {
+        "value": "vijf smalle kroonbladen",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-amerikaanskrentenboompje"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 200,
+          "max": 1200
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-amerikaanskrentenboompje"
+        ]
+      }
+    },
+    {
+      "id": "tulpen",
+      "commonName": "Tulpen",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd.",
+      "art": {
+        "symbol": "art/symbols/cup.svg",
+        "illustration": "art/plants/tulpen.svg"
+      },
+      "botanicalName": {
+        "value": "Tulipa",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-tulpen"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "03-late",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-tulpen"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "kelkvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "rhs-tulip"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "magnolia",
+      "commonName": "Magnolia",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. Sommige soorten bloeien in het voorjaar voordat het blad komt, andere in de zomer. Kleuren: wit, roze, magenta en soms geel.",
+      "art": {
+        "symbol": "art/symbols/cup.svg",
+        "illustration": "art/plants/magnolia.svg"
+      },
+      "botanicalName": {
+        "value": "Magnolia",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-magnolia"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "03",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-magnolia"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "ster- of tulpvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-magnolia"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "sering",
+      "commonName": "Sering",
+      "location": "",
+      "notes": "De hoogte is het maximum. De bloemen kunnen paars, lila of wit zijn. Gardeners' World noemt april tot en met juli.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/sering.svg"
+      },
+      "botanicalName": {
+        "value": "Syringa vulgaris",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-sering"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-sering"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "dichte tros",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-sering"
+        ]
+      },
+      "heightCm": {
+        "value": 700,
+        "status": "sourced",
+        "sourceIds": [
+          "wp-sering"
+        ]
+      }
+    },
+    {
+      "id": "vingerhoedskruid",
+      "commonName": "Vingerhoedskruid",
+      "location": "",
+      "notes": "Giftig. Gardeners' World geeft in de kalender alleen mei en juni. De kleur is die van de wilde plant; tuinvormen kunnen roze, rood of wit zijn.",
+      "art": {
+        "symbol": "art/symbols/bell.svg",
+        "illustration": "art/plants/vingerhoedskruid.svg"
+      },
+      "botanicalName": {
+        "value": "Digitalis purpurea",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vingerhoedskruid"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vingerhoedskruid"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "lichtpaars"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vingerhoedskruid"
+        ]
+      },
+      "flowerForm": {
+        "value": "klokvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vingerhoedskruid"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 30,
+          "max": 180
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-vingerhoedskruid"
+        ]
+      }
+    },
+    {
+      "id": "blauwe-druifjes",
+      "commonName": "Blauwe druifjes",
+      "location": "",
+      "notes": "Ook andere Muscari-soorten worden onder deze naam verkocht.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/blauwe-druifjes.svg"
+      },
+      "botanicalName": {
+        "value": "Muscari botryoides",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-blauwedruifjes"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "03",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-blauwedruifjes"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "blauw"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-blauwedruifjes"
+        ]
+      },
+      "flowerForm": {
+        "value": "aarvormige tros",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-blauwedruifjes"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 7,
+          "max": 30
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-blauwedruifjes"
+        ]
+      }
+    },
+    {
+      "id": "kersenboom",
+      "commonName": "Kersenboom",
+      "location": "",
+      "notes": "De hoogte is het maximum. Vastgelegd als zoete kers; een zure kers of sierkers is anders.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/kersenboom.svg"
+      },
+      "botanicalName": {
+        "value": "Prunus avium",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-kersenboom",
+          "wp-zoetekers"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zoetekers",
+          "gw-kersenboom"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zoetekers"
+        ]
+      },
+      "flowerForm": {
+        "value": "vijf kroonbladen",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zoetekers"
+        ]
+      },
+      "heightCm": {
+        "value": 2000,
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zoetekers"
+        ]
+      }
+    },
+    {
+      "id": "clematis",
+      "commonName": "Clematis",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/clematis.svg"
+      },
+      "botanicalName": {
+        "value": "Clematis",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-clematis"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "02",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-clematis"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "van klein en klokvormig tot groot en open",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-clematis"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "rozen",
+      "commonName": "Rozen",
+      "location": "",
+      "notes": "Meerdere planten in verschillende kleuren. De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd.",
+      "art": {
+        "symbol": "art/symbols/rosette.svg",
+        "illustration": "art/plants/rozen.svg"
+      },
+      "botanicalName": {
+        "value": "Rosa",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-rozen"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-rozen"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "verschillende kleuren"
+        ],
+        "status": "owner",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "enkel (meestal vijf kroonbladen) of gevuld",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-rozen",
+          "wk-rose"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "wisteria",
+      "commonName": "Wisteria",
+      "location": "",
+      "notes": "Ook bekend als blauweregen. Bloeit soms al in de tweede helft van april.",
+      "art": {
+        "symbol": "art/symbols/hanging.svg",
+        "illustration": "art/plants/wisteria.svg"
+      },
+      "botanicalName": {
+        "value": "Wisteria",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-blauweregen-wisteria"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-blauweregen-wisteria"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "hangende tros",
+        "status": "sourced",
+        "sourceIds": [
+          "wk-wisteria"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "passiebloem",
+      "commonName": "Passiebloem",
+      "location": "",
+      "notes": "De soort is niet bekend. Vorm en tekening zijn van de blauwe passiebloem (Passiflora caerulea). De kalender van de bron noemt ook november.",
+      "art": {
+        "symbol": "art/symbols/daisy.svg",
+        "illustration": "art/plants/passiebloem.svg"
+      },
+      "botanicalName": {
+        "value": "Passiflora",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-passiebloem-passiflora"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-passiebloem-passiflora"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "open, met een krans van draden",
+        "status": "sourced",
+        "sourceIds": [
+          "wk-passiflora_caerulea"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "salie",
+      "commonName": "Salie",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. Als het keukensalie is (Salvia officinalis), noemt Plantago juni tot en met augustus.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/salie.svg"
+      },
+      "botanicalName": {
+        "value": "Salvia",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-salvia"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "11"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-salvia"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "buisvormige lipbloemen",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-salvia"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "oregano",
+      "commonName": "Oregano",
+      "location": "",
+      "notes": "De bloemen zijn paarsrood of roze.",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/oregano.svg"
+      },
+      "botanicalName": {
+        "value": "Origanum vulgare",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-wildemarjolein"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-wildemarjolein"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "plat scherm",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-wildemarjolein"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 30,
+          "max": 60
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-wildemarjolein"
+        ]
+      }
+    },
+    {
+      "id": "phlox",
+      "commonName": "Phlox",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. De vorm geldt voor Phlox paniculata, de hoge vlambloem.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/phlox.svg"
+      },
+      "botanicalName": {
+        "value": "Phlox",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-phlox"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-phlox"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "pluim",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-phlox-paniculata"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "camelia",
+      "commonName": "Camelia",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. Sommige soorten bloeien in de herfst, andere van de late winter tot het vroege voorjaar. Kleuren: wit, roze of rood.",
+      "art": {
+        "symbol": "art/symbols/rosette.svg",
+        "illustration": "art/plants/camelia.svg"
+      },
+      "botanicalName": {
+        "value": "Camellia",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-camelia"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "10",
+            "end": "04"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-camelia"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "enkel of gevuld, met gele meeldraden",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-camelia",
+          "wk-camellia"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "kamperfoelie",
+      "commonName": "Kamperfoelie",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd.",
+      "art": {
+        "symbol": "art/symbols/trumpet.svg",
+        "illustration": "art/plants/kamperfoelie.svg"
+      },
+      "botanicalName": {
+        "value": "Lonicera",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-kamperfoelie"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-kamperfoelie"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "buisvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-kamperfoelie"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "klimop",
+      "commonName": "Klimop",
+      "location": "",
+      "notes": "Kan soms 30 meter hoog worden.",
+      "art": {
+        "symbol": "art/symbols/globe.svg",
+        "illustration": "art/plants/klimop.svg"
+      },
+      "botanicalName": {
+        "value": "Hedera helix",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-klimop",
+          "gw-hedera"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "09",
+            "end": "12"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-klimop",
+          "gw-hedera"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "geelgroen"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-klimop",
+          "gw-hedera"
+        ]
+      },
+      "flowerForm": {
+        "value": "bolvormig scherm",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-klimop"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 300,
+          "max": 1200
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-klimop"
+        ]
+      }
+    },
+    {
+      "id": "klimhortensia",
+      "commonName": "Klimhortensia",
+      "location": "",
+      "notes": "Plantago noemt alleen juni en juli.",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/klimhortensia.svg"
+      },
+      "botanicalName": {
+        "value": "Hydrangea petiolaris",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-petiolaris",
+          "gw-klimhortensia"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-klimhortensia"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-petiolaris"
+        ]
+      },
+      "flowerForm": {
+        "value": "schermvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-petiolaris"
+        ]
+      },
+      "heightCm": {
+        "value": 800,
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-petiolaris"
+        ]
+      }
+    },
+    {
+      "id": "appelboom",
+      "commonName": "Appelboom",
+      "location": "",
+      "notes": "De bloemen zijn wit of roze. Gardeners' World noemt maart en april.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/appelboom.svg"
+      },
+      "botanicalName": {
+        "value": "Malus domestica",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-appel"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-appel"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "vijf kroonbladen",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-appel"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 200,
+          "max": 1000
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-appel"
+        ]
+      }
+    },
+    {
+      "id": "perenboom",
+      "commonName": "Perenboom",
+      "location": "",
+      "notes": "De samenvatting van de bron noemt juni tot en met november, maar bij hoofdbloei staat april en mei. Dat laatste is hier gebruikt.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/perenboom.svg"
+      },
+      "botanicalName": {
+        "value": "Pyrus communis",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-peer"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-peer"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-peer"
+        ]
+      },
+      "flowerForm": {
+        "value": "schermvormige tros",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-peer"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 600,
+          "max": 1800
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-peer"
+        ]
+      }
+    },
+    {
+      "id": "pluimhortensia",
+      "commonName": "Pluimhortensia",
+      "location": "",
+      "notes": "De bloemen verkleuren vaak naar roze. Plantago noemt alleen augustus.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/pluimhortensia.svg"
+      },
+      "botanicalName": {
+        "value": "Hydrangea paniculata",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-paniculata",
+          "gw-pluimhortensia"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-pluimhortensia"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-paniculata"
+        ]
+      },
+      "flowerForm": {
+        "value": "pluim",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-hydrangea-paniculata"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "crocosmia",
+      "commonName": "Crocosmia",
+      "location": "",
+      "notes": "De bloemen kunnen rood, oranje of geel zijn. Volgens dezelfde bron begint de bloei soms al in juni.",
+      "art": {
+        "symbol": "art/symbols/trumpet.svg",
+        "illustration": "art/plants/crocosmia.svg"
+      },
+      "botanicalName": {
+        "value": "Crocosmia",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-crocosmia"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-crocosmia"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "boogvormige tros",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-crocosmia"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "koninginnekruid",
+      "commonName": "Koninginnekruid",
+      "location": "",
+      "notes": "Ook bekend als leverkruid. Kan soms 150 cm hoog worden.",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/koninginnekruid.svg"
+      },
+      "botanicalName": {
+        "value": "Eupatorium cannabinum",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-koninginnekruid"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-koninginnekruid"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "roze"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-koninginnekruid"
+        ]
+      },
+      "flowerForm": {
+        "value": "schermvormige pluim",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-koninginnekruid"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 50,
+          "max": 100
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-koninginnekruid"
+        ]
+      }
+    },
+    {
+      "id": "japanse-anemoon",
+      "commonName": "Japanse anemoon",
+      "location": "",
+      "notes": "De bloemen kunnen lichtroze of wit zijn.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/japanse-anemoon.svg"
+      },
+      "botanicalName": {
+        "value": "Anemone hupehensis of Anemone × hybrida",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-herfstanemoon"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "08",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-herfstanemoon"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "open, met meestal vijf bloembladen",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-herfstanemoon",
+          "wk-eriocapitella_hupehensis"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "nagelkruid",
+      "commonName": "Nagelkruid",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/nagelkruid.svg"
+      },
+      "botanicalName": {
+        "value": "Geum",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-geum"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-geum"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "meestal vijf kroonbladen",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-geelnagelkruid"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "skimmia",
+      "commonName": "Skimmia",
+      "location": "",
+      "notes": "Plantago noemt alleen april.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/skimmia.svg"
+      },
+      "botanicalName": {
+        "value": "Skimmia japonica",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-skimmia"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-skimmia"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-skimmia-japonica"
+        ]
+      },
+      "flowerForm": {
+        "value": "pluim",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-skimmia-japonica"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 75,
+          "max": 100
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-skimmia-japonica"
+        ]
+      }
+    },
+    {
+      "id": "hosta",
+      "commonName": "Hosta",
+      "location": "",
+      "notes": "De bloemen kunnen paars of wit zijn.",
+      "art": {
+        "symbol": "art/symbols/bell.svg",
+        "illustration": "art/plants/hosta.svg"
+      },
+      "botanicalName": {
+        "value": "Hosta",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-hosta"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-hosta"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "hangende bloemen in een tros",
+        "status": "sourced",
+        "sourceIds": [
+          "wk-hosta"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "kogeldistel",
+      "commonName": "Kogeldistel",
+      "location": "",
+      "notes": "Veel tuinsoorten zijn blauw. Dat moet nog in de tuin worden nagekeken.",
+      "art": {
+        "symbol": "art/symbols/globe.svg",
+        "illustration": "art/plants/kogeldistel.svg"
+      },
+      "botanicalName": {
+        "value": "Echinops",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-kogeldistel"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-kogeldistel"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "bolvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-kogeldistel"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "lavendel",
+      "commonName": "Lavendel",
+      "location": "",
+      "notes": "Als het echte lavendel is (Lavandula angustifolia), noemt wilde-planten.nl juni tot en met augustus.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/lavendel.svg"
+      },
+      "botanicalName": {
+        "value": "Lavandula",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-lavendel"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-lavendel"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "aar",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-lavendel",
+          "wp-echtelavendel"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "rozemarijn",
+      "commonName": "Rozemarijn",
+      "location": "",
+      "notes": "Gardeners' World noemt maart tot en met mei.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/rozemarijn.svg"
+      },
+      "botanicalName": {
+        "value": "Salvia rosmarinus (Rosmarinus officinalis)",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-rozemarijn"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-rozemarijn"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "blauwlila"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-rozemarijn"
+        ]
+      },
+      "flowerForm": {
+        "value": "kleine bloemen in de bladoksels",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-rozemarijn"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 50,
+          "max": 150
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-rozemarijn"
+        ]
+      }
+    },
+    {
+      "id": "vijg",
+      "commonName": "Vijg",
+      "location": "",
+      "notes": "De bronnen spreken elkaar tegen over de bloei: Gardeners' World noemt juni, Plantago maart. De tekening toont blad en vruchten.",
+      "art": {
+        "symbol": "art/symbols/leaf.svg",
+        "illustration": "art/plants/vijg.svg"
+      },
+      "botanicalName": {
+        "value": "Ficus carica",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vijgenboom",
+          "pl-ficus-carica"
+        ]
+      },
+      "bloom": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "heightCm": {
+        "value": {
+          "min": 200,
+          "max": 300
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-ficus-carica"
+        ]
+      }
+    },
+    {
+      "id": "rode-bes",
+      "commonName": "Rode bes",
+      "location": "",
+      "notes": "De tekening toont de vruchten.",
+      "art": {
+        "symbol": "art/symbols/hanging.svg",
+        "illustration": "art/plants/rode-bes.svg"
+      },
+      "botanicalName": {
+        "value": "Ribes rubrum",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-aalbes"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-aalbes"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "geelgroen"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-aalbes"
+        ]
+      },
+      "flowerForm": {
+        "value": "hangende tros",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-aalbes"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 90,
+          "max": 150
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-aalbes"
+        ]
+      }
+    },
+    {
+      "id": "narcis",
+      "commonName": "Narcis",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd.",
+      "art": {
+        "symbol": "art/symbols/trumpet.svg",
+        "illustration": "art/plants/narcis.svg"
+      },
+      "botanicalName": {
+        "value": "Narcissus",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-narcis-narcissus"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "02",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-narcis-narcissus"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "trompet met een krans van bloembladen",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-narcis-narcissus"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 5,
+          "max": 45
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "gw-narcis-narcissus"
+        ]
+      }
+    },
+    {
+      "id": "vergeet-me-niet",
+      "commonName": "Vergeet-me-niet",
+      "location": "",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/vergeet-me-niet.svg"
+      },
+      "botanicalName": {
+        "value": "Myosotis",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vergeet-me-nietjes"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vergeet-me-nietjes"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "blauw"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vergeet-me-nietjes"
+        ]
+      },
+      "flowerForm": {
+        "value": "klein, vlak tot schotelvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-bosvergeet-mij-nietje"
+        ]
+      },
+      "heightCm": {
+        "value": 30,
+        "status": "sourced",
+        "sourceIds": [
+          "gw-vergeet-me-nietjes"
+        ]
+      }
+    },
+    {
+      "id": "erysimum-linifolium",
+      "commonName": "Erysimum linifolium",
+      "location": "",
+      "notes": "De bloeitijd geldt voor muurbloemen (Erysimum) in het algemeen. Kleur en hoogte gelden voor deze soort en komen uit een Amerikaanse bron.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/erysimum-linifolium.svg"
+      },
+      "botanicalName": {
+        "value": "Erysimum linifolium",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-erysimum-linifolium",
+          "nc-erysimum"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-muurbloem"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "lavendel"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "nc-erysimum"
+        ]
+      },
+      "flowerForm": {
+        "value": "tros van bloemen met vier kroonbladen",
+        "status": "sourced",
+        "sourceIds": [
+          "nc-erysimum"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 15,
+          "max": 45
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "nc-erysimum"
+        ]
+      }
+    },
+    {
+      "id": "agapanthus",
+      "commonName": "Agapanthus",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. De bloemen kunnen blauw, wit of lila zijn.",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/agapanthus.svg"
+      },
+      "botanicalName": {
+        "value": "Agapanthus",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-agapanthus"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-agapanthus"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "bolvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-agapanthus"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "malva",
+      "commonName": "Malva",
+      "location": "",
+      "notes": "De soort is niet bekend. Groot kaasjeskruid bloeit van juni tot en met november, muskuskaasjeskruid van juli tot en met september.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/malva.svg"
+      },
+      "botanicalName": {
+        "value": "Malva",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-grootkaasjeskruid",
+          "wp-muskuskaasjeskruid"
+        ]
+      },
+      "bloom": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "vijf kroonbladen met donkere strepen",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-grootkaasjeskruid",
+          "wp-muskuskaasjeskruid"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "thalictrum",
+      "commonName": "Thalictrum",
+      "location": "",
+      "notes": "De soort is niet bekend. Vorm en tekening zijn van de inheemse poelruit (Thalictrum flavum), die in juni en juli bloeit.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/thalictrum.svg"
+      },
+      "botanicalName": {
+        "value": "Thalictrum",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-poelruit"
+        ]
+      },
+      "bloom": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "pluim met veel meeldraden",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-poelruit"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "pindakaasboom",
+      "commonName": "Pindakaasboom",
+      "location": "",
+      "notes": "De bloemen zijn wit, de kelk eromheen kleurt rood.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/pindakaasboom.svg"
+      },
+      "botanicalName": {
+        "value": "Clerodendrum trichotomum",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-clerodendrum-trichotomum"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "08",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-clerodendrum-trichotomum"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit",
+          "rood"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-clerodendrum-trichotomum"
+        ]
+      },
+      "flowerForm": {
+        "value": "vijf kroonbladen in een gelobde kelk",
+        "status": "sourced",
+        "sourceIds": [
+          "wk-clerodendrum_trichotomum"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 200,
+          "max": 400
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-clerodendrum-trichotomum"
+        ]
+      }
+    },
+    {
+      "id": "longkruid",
+      "commonName": "Longkruid",
+      "location": "",
+      "notes": "Stond eerst als leverkruid op de lijst. Volgens de tuineigenaar is het misschien longkruid. Bij gevlekt longkruid zijn de bloemen eerst roze en later blauw.",
+      "art": {
+        "symbol": "art/symbols/trumpet.svg",
+        "illustration": "art/plants/longkruid.svg"
+      },
+      "botanicalName": {
+        "value": "Pulmonaria",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-longkruid",
+          "wp-gevlektlongkruid"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "02",
+            "end": "05"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-longkruid",
+          "wp-gevlektlongkruid"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "trompetvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-gevlektlongkruid"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 10,
+          "max": 30
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-gevlektlongkruid"
+        ]
+      }
+    },
+    {
+      "id": "korenbloem",
+      "commonName": "Korenbloem",
+      "location": "",
+      "notes": "Gardeners' World noemt mei tot en met juli.",
+      "art": {
+        "symbol": "art/symbols/daisy.svg",
+        "illustration": "art/plants/korenbloem.svg"
+      },
+      "botanicalName": {
+        "value": "Centaurea cyanus",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-korenbloem"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-korenbloem"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "blauw"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-korenbloem"
+        ]
+      },
+      "flowerForm": {
+        "value": "stralend bloemhoofdje",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-korenbloem"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 30,
+          "max": 60
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-korenbloem"
+        ]
+      }
+    },
+    {
+      "id": "amerikaanse-sering",
+      "commonName": "Amerikaanse sering",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. Meestal blauw, maar er zijn ook witte en roze soorten.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/amerikaanse-sering.svg"
+      },
+      "botanicalName": {
+        "value": "Ceanothus",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-amerikaanse-sering"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "07"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-amerikaanse-sering"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "blauw"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-amerikaanse-sering"
+        ]
+      },
+      "flowerForm": {
+        "value": "kegelvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-amerikaanse-sering"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "sedum",
+      "commonName": "Sedum",
+      "location": "",
+      "notes": "De bloeitijd geldt voor de hele groep. Jouw soort bloeit misschien maar een deel van die tijd. Vorm en tekening zijn van de hemelsleutel, een hoge sedum.",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/sedum.svg"
+      },
+      "botanicalName": {
+        "value": "Sedum of Hylotelephium",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-sedum"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-sedum"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "schermvormige tuil",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-hemelsleutel"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "zilverkaars",
+      "commonName": "Zilverkaars",
+      "location": "",
+      "notes": "Als het zwarte zilverkaars is (Actaea racemosa), noemt Plantago augustus en september.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/zilverkaars.svg"
+      },
+      "botanicalName": {
+        "value": "Actaea simplex",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-actaea-simplex"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "09",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-actaea-simplex"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-actaea-simplex"
+        ]
+      },
+      "flowerForm": {
+        "value": "tros",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-actaea-simplex"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "gebroken-hartje",
+      "commonName": "Gebroken hartje",
+      "location": "",
+      "notes": "Giftig. Er bestaat ook een helemaal witte vorm.",
+      "art": {
+        "symbol": "art/symbols/heart.svg",
+        "illustration": "art/plants/gebroken-hartje.svg"
+      },
+      "botanicalName": {
+        "value": "Lamprocapnos spectabilis (Dicentra spectabilis)",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-gebroken-hartje",
+          "pl-dicentra-spectabilis"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "04",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-gebroken-hartje",
+          "pl-dicentra-spectabilis"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "roze",
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-gebroken-hartje",
+          "pl-dicentra-spectabilis"
+        ]
+      },
+      "flowerForm": {
+        "value": "hartvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-gebroken-hartje"
+        ]
+      },
+      "heightCm": {
+        "value": 60,
+        "status": "sourced",
+        "sourceIds": [
+          "gw-gebroken-hartje"
+        ]
+      }
+    },
+    {
+      "id": "appelbes",
+      "commonName": "Appelbes",
+      "location": "",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/appelbes.svg"
+      },
+      "botanicalName": {
+        "value": "Aronia × prunifolia",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zwarteappelbes"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zwarteappelbes"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zwarteappelbes"
+        ]
+      },
+      "flowerForm": {
+        "value": "tuil",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zwarteappelbes"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 40,
+          "max": 300
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-zwarteappelbes"
+        ]
+      }
+    },
+    {
+      "id": "sierui",
+      "commonName": "Sierui",
+      "location": "",
+      "notes": "De meeste bloeien in mei en juni, sommige later. Meestal paars, maar er zijn ook blauwe, witte, gele en roze soorten.",
+      "art": {
+        "symbol": "art/symbols/globe.svg",
+        "illustration": "art/plants/sierui.svg"
+      },
+      "botanicalName": {
+        "value": "Allium",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-allium-sierui"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "rhs-allium"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "paars"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-allium-sierui"
+        ]
+      },
+      "flowerForm": {
+        "value": "bolvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-allium-sierui"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "krokussen",
+      "commonName": "Krokussen",
+      "location": "",
+      "notes": "Dit zijn twee groepen: voorjaarskrokussen en herfstkrokussen. Elke plant bloeit in één van deze seizoenen.",
+      "art": {
+        "symbol": "art/symbols/cup.svg",
+        "illustration": "art/plants/krokussen.svg"
+      },
+      "botanicalName": {
+        "value": "Crocus",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-krokus"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "02",
+            "end": "04"
+          },
+          {
+            "start": "09",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-krokus"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "kelkvormig",
+        "status": "sourced",
+        "sourceIds": [
+          "wk-crocus"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "valeriaan",
+      "commonName": "Valeriaan",
+      "location": "",
+      "notes": "Gardeners' World noemt april tot en met juli. Rode valeriaan (rode spoorbloem) is een andere plant.",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/valeriaan.svg"
+      },
+      "botanicalName": {
+        "value": "Valeriana officinalis",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-echtevaleriaan"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "07"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-echtevaleriaan"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "lichtroze"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-echtevaleriaan"
+        ]
+      },
+      "flowerForm": {
+        "value": "schermvormige tuil",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-echtevaleriaan"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 60,
+          "max": 120
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-echtevaleriaan"
+        ]
+      }
+    },
+    {
+      "id": "stokroos",
+      "commonName": "Stokroos",
+      "location": "",
+      "notes": "De bloemen kunnen roze, rood, wit, geel of donkerpaarsrood zijn. Gardeners' World noemt juni tot en met september.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/stokroos.svg"
+      },
+      "botanicalName": {
+        "value": "Alcea rosea",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-stokroos"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-stokroos"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "grote bloemen aan lange, rechte stengels",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-stokroos"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 150,
+          "max": 300
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-stokroos"
+        ]
+      }
+    },
+    {
+      "id": "pioenroos",
+      "commonName": "Pioenroos",
+      "location": "",
+      "notes": "Elke plant bloeit ongeveer twee weken.",
+      "art": {
+        "symbol": "art/symbols/rosette.svg",
+        "illustration": "art/plants/pioenroos.svg"
+      },
+      "botanicalName": {
+        "value": "Paeonia",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-pioenroos"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "06"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-pioenroos"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "enkel tot gevuld",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-pioenroos",
+          "wk-peony"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "helmkruid",
+      "commonName": "Helmkruid",
+      "location": "",
+      "notes": "De soort is niet bekend. Knopig en geoord helmkruid bloeien allebei van juni tot en met september.",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/helmkruid.svg"
+      },
+      "botanicalName": {
+        "value": "Scrophularia",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-knopighelmkruid",
+          "wp-geoordhelmkruid"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-knopighelmkruid",
+          "wp-geoordhelmkruid"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "kleine helmvormige bloemen in een pluim",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-knopighelmkruid"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "venkel",
+      "commonName": "Venkel",
+      "location": "",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/umbel.svg",
+        "illustration": "art/plants/venkel.svg"
+      },
+      "botanicalName": {
+        "value": "Foeniculum vulgare",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-venkel"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "11"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-venkel"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "geel"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "wp-venkel"
+        ]
+      },
+      "flowerForm": {
+        "value": "groot scherm",
+        "status": "sourced",
+        "sourceIds": [
+          "wp-venkel"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 90,
+          "max": 150
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "wp-venkel"
+        ]
+      }
+    },
+    {
+      "id": "cosmea",
+      "commonName": "Cosmea",
+      "location": "",
+      "notes": "De bloemen kunnen wit, roze, rood of oranje zijn. Plantago noemt een hoogte van 50 tot 75 cm.",
+      "art": {
+        "symbol": "art/symbols/daisy.svg",
+        "illustration": "art/plants/cosmea.svg"
+      },
+      "botanicalName": {
+        "value": "Cosmos bipinnatus",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-cosmea",
+          "pl-cosmos-bipinnatus"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "10"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-cosmea",
+          "pl-cosmos-bipinnatus"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "schaalvormig, met een geel hart",
+        "status": "sourced",
+        "sourceIds": [
+          "wk-cosmos_bipinnatus"
+        ]
+      },
+      "heightCm": {
+        "value": 125,
+        "status": "sourced",
+        "sourceIds": [
+          "gw-cosmea"
+        ]
+      }
+    },
+    {
+      "id": "scharnierbloem",
+      "commonName": "Scharnierbloem",
+      "location": "",
+      "notes": "De bloemen kunnen paars, roze of wit zijn.",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": "art/plants/scharnierbloem.svg"
+      },
+      "botanicalName": {
+        "value": "Physostegia virginiana",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-physostegia-virginiana"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "hj-physostegia"
+        ]
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": "dichte aar",
+        "status": "sourced",
+        "sourceIds": [
+          "hj-physostegia"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 60,
+          "max": 120
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "hj-physostegia"
+        ]
+      }
+    },
+    {
+      "id": "geitenbaard",
+      "commonName": "Geitenbaard",
+      "location": "",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/cluster.svg",
+        "illustration": "art/plants/geitenbaard.svg"
+      },
+      "botanicalName": {
+        "value": "Aruncus dioicus",
+        "status": "sourced",
+        "sourceIds": [
+          "pl-aruncus-dioicus"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-aruncus-dioicus"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "pl-aruncus-dioicus"
+        ]
+      },
+      "flowerForm": {
+        "value": "pluim",
+        "status": "sourced",
+        "sourceIds": [
+          "wk-aruncus_dioicus"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 50,
+          "max": 150
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-aruncus-dioicus"
+        ]
+      }
+    },
+    {
+      "id": "klimjasmijn",
+      "commonName": "Klimjasmijn",
+      "location": "",
+      "notes": "Kan Toscaanse jasmijn (Trachelospermum jasminoides) of gewone jasmijn (Jasminum officinale) zijn. Kleur, vorm en bloeitijd zijn bij beide gelijk.",
+      "art": {
+        "symbol": "art/symbols/petals.svg",
+        "illustration": "art/plants/klimjasmijn.svg"
+      },
+      "botanicalName": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-toscaanse-jasmijn",
+          "gw-jasmijn"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-toscaanse-jasmijn",
+          "gw-jasmijn"
+        ]
+      },
+      "flowerForm": {
+        "value": "stervormig",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-toscaanse-jasmijn",
+          "gw-jasmijn"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "echinacea",
+      "commonName": "Echinacea",
+      "location": "",
+      "notes": "Ook bekend als rode zonnehoed. Plantago noemt juli tot en met september. Gardeners' World noemt een hoogte van 150 cm.",
+      "art": {
+        "symbol": "art/symbols/daisy.svg",
+        "illustration": "art/plants/echinacea.svg"
+      },
+      "botanicalName": {
+        "value": "Echinacea purpurea",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-echinacea-purpurea",
+          "pl-echinacea-purpurea"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-echinacea-purpurea"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "roze"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "gw-echinacea-purpurea"
+        ]
+      },
+      "flowerForm": {
+        "value": "madeliefvormig, met een grote kegel",
+        "status": "sourced",
+        "sourceIds": [
+          "gw-echinacea-purpurea"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 30,
+          "max": 100
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "pl-echinacea-purpurea"
+        ]
+      }
+    }
+  ]
+}

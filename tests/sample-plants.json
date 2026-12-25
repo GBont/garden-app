@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "region": "Invented sample data",
+  "sources": {
+    "sample": {
+      "title": "Invented sample source",
+      "publisher": "Not a real source",
+      "url": "https://example.com/",
+      "accessed": "2026-12-25"
+    }
+  },
+  "plants": [
+    {
+      "id": "sample-daisy",
+      "commonName": "Sample daisy",
+      "location": "Back border",
+      "notes": "Invented plant for testing the screens.",
+      "art": {
+        "symbol": "art/symbols/daisy.svg",
+        "illustration": "tests/art/daisy.svg"
+      },
+      "botanicalName": {
+        "value": "Exemplum daisy",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05-late",
+            "end": "07-mid"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "roze"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerForm": {
+        "value": "daisy",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "heightCm": {
+        "value": {
+          "min": 60,
+          "max": 90
+        },
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      }
+    },
+    {
+      "id": "sample-bell",
+      "commonName": "Sample bell",
+      "location": "Front bed",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/bell.svg",
+        "illustration": "tests/art/bell.svg"
+      },
+      "botanicalName": {
+        "value": "Exemplum bell",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "06",
+            "end": "08"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "paars"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerForm": {
+        "value": "bell",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "heightCm": {
+        "value": 45,
+        "status": "owner",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "sample-spike",
+      "commonName": "Sample spike",
+      "location": "Patio pot",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/spike.svg",
+        "illustration": null
+      },
+      "botanicalName": {
+        "value": "Exemplum spike",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "05",
+            "end": "06"
+          },
+          {
+            "start": "09",
+            "end": "09"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "blauw",
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerForm": {
+        "value": "spike",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "sample-cup",
+      "commonName": "Sample cup",
+      "location": "Front bed",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/cup.svg",
+        "illustration": null
+      },
+      "botanicalName": {
+        "value": "Exemplum cup",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "03-late",
+            "end": "05-early"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "geel"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerForm": {
+        "value": "cup",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "heightCm": {
+        "value": 30,
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      }
+    },
+    {
+      "id": "sample-globe",
+      "commonName": "Sample globe",
+      "location": "Back border",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/globe.svg",
+        "illustration": null
+      },
+      "botanicalName": {
+        "value": "Exemplum globe",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "07-mid",
+            "end": "09-mid"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "wit"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerForm": {
+        "value": "globe",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "heightCm": {
+        "value": 100,
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      }
+    },
+    {
+      "id": "sample-winter",
+      "commonName": "Sample winter cup with a deliberately long name",
+      "location": "Under the tree",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/cup.svg",
+        "illustration": null
+      },
+      "botanicalName": {
+        "value": "Exemplum cup",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "bloom": {
+        "value": [
+          {
+            "start": "12-mid",
+            "end": "02-early"
+          }
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerColors": {
+        "value": [
+          "crème"
+        ],
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "flowerForm": {
+        "value": "cup",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "heightCm": {
+        "value": 15,
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      }
+    },
+    {
+      "id": "sample-mystery",
+      "commonName": "Sample mystery",
+      "location": "",
+      "notes": "",
+      "art": {
+        "symbol": "art/symbols/leaf.svg",
+        "illustration": null
+      },
+      "botanicalName": {
+        "value": "Exemplum ignotum",
+        "status": "sourced",
+        "sourceIds": [
+          "sample"
+        ]
+      },
+      "bloom": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerColors": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "flowerForm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      },
+      "heightCm": {
+        "value": null,
+        "status": "unknown",
+        "sourceIds": []
+      }
+    }
+  ]
+}
